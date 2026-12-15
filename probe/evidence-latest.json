@@ -1,38 +1,40 @@
 {
- "run_date": "2026-12-14",
+ "run_date": "2026-12-15",
  "counts": {
   "sites": 219,
-  "parses": 22,
+  "parses": 23,
   "lives": 8,
   "prev_sites": 219
  },
  "per_source": {
-  "fm": 39,
+  "fm": 42,
   "k4": 0,
   "my": 101,
   "og": 0,
   "org": 0,
   "seed": 24,
-  "wex": 55
+  "wex": 52
  },
  "cms_probe": {
   "probed": 39,
   "verdicts": {
-   "alive": 24,
-   "uncertain": 7,
+   "alive": 23,
+   "uncertain": 8,
    "dead": 8
   }
  },
  "in_out": {
   "in": [
-   "🌫┆灰松┆网盘",
-   "🎆┆花火┆APP",
-   "📄┆留白┆APP"
+   "🦆┃天鹅┃APP",
+   "🌤︎️┃云播┃影视",
+   "🏭┃厂长┃影视",
+   "🎤世纪┃音乐"
   ],
   "out": [
-   "☘️┆听风┆知秋",
-   "🤡魔都┃动漫🤡",
-   "🎃‍小红┃听书🎃"
+   "🫛┃蔬菜┃APP",
+   "🤡共和┃动漫🤡",
+   "🤡稀饭┃动漫🤡",
+   "🤡次元┃动漫🤡"
   ]
  },
  "quality_claims_renamed": [
