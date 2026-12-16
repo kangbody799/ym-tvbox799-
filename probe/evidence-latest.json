@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-15",
+ "run_date": "2026-12-16",
  "counts": {
   "sites": 219,
   "parses": 23,
@@ -18,24 +18,14 @@
  "cms_probe": {
   "probed": 39,
   "verdicts": {
-   "alive": 23,
-   "uncertain": 8,
+   "alive": 24,
+   "uncertain": 7,
    "dead": 8
   }
  },
  "in_out": {
-  "in": [
-   "🦆┃天鹅┃APP",
-   "🌤︎️┃云播┃影视",
-   "🏭┃厂长┃影视",
-   "🎤世纪┃音乐"
-  ],
-  "out": [
-   "🫛┃蔬菜┃APP",
-   "🤡共和┃动漫🤡",
-   "🤡稀饭┃动漫🤡",
-   "🤡次元┃动漫🤡"
-  ]
+  "in": [],
+  "out": []
  },
  "quality_claims_renamed": [
   {
